@@ -1,0 +1,18 @@
+{
+	"name": "@opencut/openmontage-bridge",
+	"version": "0.0.0",
+	"description": "Adapter that imports OpenMontage sessions as editable OpenCut projects",
+	"main": "./src/index.ts",
+	"types": "./src/index.ts",
+	"exports": {
+		".": "./src/index.ts"
+	},
+	"scripts": {
+		"test": "bun test"
+	},
+	"devDependencies": {
+		"@types/bun": "latest",
+		"@types/node": "^24.2.1",
+		"typescript": "^5.8.3"
+	}
+}
