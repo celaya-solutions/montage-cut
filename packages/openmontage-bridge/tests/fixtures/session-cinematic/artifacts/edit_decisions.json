@@ -1,0 +1,12 @@
+{
+	"schema": "edit_decisions",
+	"project": "session-cinematic",
+	"render_runtime": "hyperframes",
+	"renderer_family": "cinematic-trailer",
+	"cuts": [
+		{ "scene": "beat-1-brand", "asset": "a_servers", "in_seconds": 0, "out_seconds": 4, "overlay": "CELAYA SOLUTIONS word-rise" },
+		{ "scene": "beat-2-build", "asset": "b_circuit", "in_seconds": 4, "out_seconds": 8, "overlay": "Build the future" }
+	],
+	"subtitles": { "enabled": false },
+	"music": { "status": "pending_user_drop" }
+}

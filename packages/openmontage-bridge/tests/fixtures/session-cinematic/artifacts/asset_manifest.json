@@ -1,0 +1,8 @@
+{
+	"schema": "asset_manifest",
+	"project": "session-cinematic",
+	"assets": [
+		{ "id": "a_servers", "type": "video", "role": "broll", "scene": "beat-1-brand", "staged_path": "/tmp/staged/a_servers.mp4", "workspace_path": "hyperframes/assets/a_servers.mp4" },
+		{ "id": "b_circuit", "type": "video", "role": "broll", "scene": "beat-2-build", "staged_path": "/tmp/staged/b_circuit.mp4", "workspace_path": "hyperframes/assets/b_circuit.mp4" }
+	]
+}

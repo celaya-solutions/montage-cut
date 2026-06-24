@@ -1,0 +1,51 @@
+{
+	"version": "1.0",
+	"assets": [
+		{
+			"id": "narration-full",
+			"type": "audio",
+			"subtype": "narration",
+			"path": "assets/audio/narration.mp3",
+			"source_tool": "piper_tts",
+			"duration_seconds": 6.0,
+			"cost_usd": 0.0,
+			"scene_id": "all"
+		},
+		{
+			"id": "music-bg",
+			"type": "audio",
+			"subtype": "music",
+			"path": "assets/music/bg.mp3",
+			"source_tool": "pixabay_music",
+			"duration_seconds": 6.0,
+			"cost_usd": 0.0,
+			"scene_id": "all"
+		},
+		{
+			"id": "img-scene1",
+			"type": "image",
+			"subtype": "scene",
+			"path": "assets/images/scene1.png",
+			"source_tool": "fixture",
+			"scene_id": "c1"
+		},
+		{
+			"id": "img-scene2",
+			"type": "image",
+			"subtype": "scene",
+			"path": "assets/images/scene2.png",
+			"source_tool": "fixture",
+			"scene_id": "c2"
+		}
+	],
+	"total_cost_usd": 0.0,
+	"metadata": {
+		"generation_summary": {
+			"narration_sections": 1,
+			"images_generated": 2,
+			"diagrams_generated": 0,
+			"music_tracks": 1,
+			"music_status": "ok_pixabay_free"
+		}
+	}
+}
