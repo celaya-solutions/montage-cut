@@ -1,0 +1,14 @@
+{
+	"narration_path": "assets/audio/narration.mp3",
+	"total": 6.0,
+	"length_scale": 1.0,
+	"sentence_silence": 0.12,
+	"segments": [
+		{ "id": "s1", "path": "assets/audio/narration.mp3", "dur": 6.0 }
+	],
+	"windows": {
+		"c1": { "start": 0.0, "end": 2.0, "seg_start": 0.0, "seg_dur": 2.0 },
+		"c2": { "start": 2.0, "end": 4.0, "seg_start": 2.0, "seg_dur": 2.0 },
+		"c3": { "start": 4.0, "end": 6.0, "seg_start": 4.0, "seg_dur": 2.0 }
+	}
+}

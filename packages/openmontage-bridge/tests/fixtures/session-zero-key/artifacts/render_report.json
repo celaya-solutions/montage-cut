@@ -1,0 +1,16 @@
+{
+	"version": "1.0",
+	"outputs": [
+		{
+			"path": "renders/final.mp4",
+			"format": "mp4",
+			"codec": "h264",
+			"audio_codec": "aac",
+			"resolution": "256x144",
+			"fps": 30,
+			"duration_seconds": 6.0,
+			"file_size_bytes": 6586,
+			"platform_target": "youtube"
+		}
+	]
+}
