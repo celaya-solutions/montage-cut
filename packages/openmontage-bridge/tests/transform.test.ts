@@ -201,6 +201,28 @@ describe("toOpenCutProject", () => {
 		}
 	});
 
+	test("normalizes a non-zero first-cut offset so video and its scene-text stay aligned", () => {
+		// OpenCut pins the first main clip to 0; the transform shifts everything to match
+		const tracks = toOpenCutProject(
+			sampleSession({
+				cuts: [
+					{ id: "c1", inSeconds: 5, outSeconds: 7, text: "Start", assetId: "img-scene1", type: "image" },
+					{ id: "c2", inSeconds: 7, outSeconds: 9, text: "Next", assetId: "img-scene2", type: "image" },
+				],
+				captions: [],
+				narration: undefined,
+				music: undefined,
+			}),
+		).scenes[0].tracks;
+		const video = byName(tracks, "Video");
+		const sceneText = byName(tracks, "Scene Text");
+		expect((video!.elements[0] as OcMediaElement).startTime).toBe(0);
+		expect((video!.elements[1] as OcMediaElement).startTime).toBe(2);
+		// the scene-text clip for c1 shifts with its video clip (stays aligned at 0)
+		expect((sceneText!.elements[0] as OcTextElement).startTime).toBe(0);
+		expect((sceneText!.elements[1] as OcTextElement).startTime).toBe(2);
+	});
+
 	test("is pure: does not mutate the input session", () => {
 		const session = sampleSession();
 		const snapshot = JSON.stringify(session);

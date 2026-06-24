@@ -102,6 +102,20 @@ export function toOpenCutProject(session: OpenMontageSession): OpenCutProject {
 		tracks.push({ id: "track-text-scene", type: "text", name: "Scene Text", elements: sceneTextElements });
 	}
 
+	// OpenCut force-pins the earliest main-video clip to time 0 on insert. Shift the
+	// whole timeline by that clip's start so every track stays aligned with it
+	// (no-op for real sessions, which already start at 0). Clamp to >= 0.
+	const videoStart = videoElements.length > 0
+		? Math.min(...videoElements.map((e) => e.startTime))
+		: 0;
+	if (videoStart > 0) {
+		for (const track of tracks) {
+			for (const el of track.elements) {
+				el.startTime = Math.max(0, round(el.startTime - videoStart));
+			}
+		}
+	}
+
 	const sceneId = `scene-${session.slug}`;
 	const scene: OcScene = { id: sceneId, name: "Main scene", isMain: true, tracks };
 
